@@ -1,0 +1,17 @@
+{
+  "name": "fuji-massage-lp",
+  "version": "1.0.0",
+  "description": "富士マッサージサロン LP - Landing Page",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx http-server",
+    "start": "npx http-server"
+  },
+  "keywords": [
+    "massage",
+    "wellness",
+    "landing-page"
+  ],
+  "author": "",
+  "license": "MIT"
+}
